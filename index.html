@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sixteen Clothing</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* HEADER */
+    .navbar-brand h2 {
+      font-weight: 700;
+      color: #fff;
+    }
+    .navbar-brand em {
+      color: #f33f3f;
+      font-style: normal;
+    }
+    .navbar-dark .navbar-nav .nav-link {
+      color: #fff;
+      transition: 0.3s;
+    }
+    .navbar-dark .navbar-nav .nav-link:hover {
+      color: #f33f3f;
+    }
+
+    /* Banner */
+    .banner {
+      background: url('assets/images/banner-bg.jpg') center/cover no-repeat;
+      color: white;
+      padding: 140px 0;
+      text-align: center;
+    }
+    .banner h2 {
+      font-weight: 700;
+      font-size: 48px;
+    }
+
+    /* Products section (demo) */
+    #products {
+      padding: 60px 0;
+      background: #fff;
+    }
+    #products h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    /* Team Section */
+    .team-section {
+      background: #f9f9f9;
+      padding: 60px 0;
+    }
+    .team-card {
+      text-align: center;
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+      background: #fff;
+    }
+    .team-card:hover {
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+    .team-card img {
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    .team-card span {
+      color: #f33f3f;
+      font-weight: 500;
+    }
+    .btn-danger {
+      background-color: #f33f3f;
+      border: none;
+    }
+    .btn-danger:hover {
+      background-color: #d22e2e;
+    }
+
+    /* Contact Form */
+    .contact-section {
+      background: #fff;
+      padding: 60px 0;
+    }
+    .contact-section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .contact-form input, 
+    .contact-form textarea {
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      width: 100%;
+    }
+    .btn-custom {
+      background-color: #f33f3f;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .btn-custom:hover {
+      background-color: #d22e2e;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#home"><h2>SIXTEEN <em>CLOTHING</em></h2></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- ✅ Câu 1: Menu hoàn chỉnh -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item active"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Our Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <section id="home" class="banner">
+    <div class="text-content">
+      <h4>WELCOME TO</h4>
+      <h2>SIXTEEN CLOTHING</h2>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="container">
+      <h2>Our Products</h2>
+      <div class="row text-center">
+        <div class="col-md-4">
+          <img src="assets/images/product_01.jpg" class="img-fluid mb-3" alt="">
+          <h5>Classic Shirt</h5>
+          <p>$25.00</p>
+        </div>
+        <div class="col-md-4">
+          <img src="assets/images/product_02.jpg" class="img-fluid mb-3" alt="">
+          <h5>Stylish Jacket</h5>
+          <p>$48.00</p>
+        </div>
+        <div class="col-md-4">
+          <img src="assets/images/product_03.jpg" class="img-fluid mb-3" alt="">
+          <h5>Summer Dress</h5>
+          <p>$39.00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / TEAM -->
+  <section id="about" class="team-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>Our Team Members</h2>
+      </div>
+
+      <div class="row" id="teamList">
+        <div class="col-md-4">
+          <div class="team-card">
+            <img src="assets/images/team_01.jpg" alt="Johnny William" class="img-fluid">
+            <h4>Johnny William</h4>
+            <span>Co-Founder</span>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing itaque corporis nulla.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="team-card">
+            <img src="assets/images/team_02.jpg" alt="Karry Pitcher" class="img-fluid">
+            <h4>Karry Pitcher</h4>
+            <span>Product Expert</span>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing itaque corporis nulla.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="team-card">
+            <img src="assets/images/team_03.jpg" alt="Michael Soft" class="img-fluid">
+            <h4>Michael Soft</h4>
+            <span>Chief Marketing</span>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing itaque corporis nulla.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <!-- ✅ Câu 3 -->
+        <button id="toggleTeam" class="btn btn-danger">Ẩn/Hiện nội dung</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <!-- ✅ Câu 4 -->
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label>Name:</label>
+              <input type="text" id="name" class="form-control" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+              <label>Email:</label>
+              <input type="email" id="email" class="form-control" placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+              <label>Subject:</label>
+              <input type="text" id="subject" class="form-control" placeholder="Enter subject">
+            </div>
+            <div class="form-group">
+              <label>Message:</label>
+              <textarea id="message" class="form-control" rows="4" placeholder="Your message here"></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn-custom">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Copyright &copy; 2025 Sixteen Clothing | Designed by TemplateMo</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // ✅ Câu 3: Ẩn/hiện team section
+    $("#toggleTeam").click(function() {
+      $("#teamList").fadeToggle(600);
+    });
+
+    // ✅ Câu 4: Validate contact form
+    $("#contactForm").submit(function(e) {
+      e.preventDefault();
+      let name = $("#name").val().trim();
+      let email = $("#email").val().trim();
+      let subject = $("#subject").val().trim();
+      let message = $("#message").val().trim();
+      let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+      if (!name || !email || !subject || !message) {
+        alert("⚠️ Vui lòng điền đầy đủ thông tin!");
+        return;
+      }
+
+      if (!emailPattern.test(email)) {
+        alert("❌ Email không hợp lệ!");
+        return;
+      }
+
+      alert("✅ Gửi liên hệ thành công!");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
